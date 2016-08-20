@@ -1,3 +1,4 @@
-李永忠 制度反腐理论的先行者 －－－李乾元 上将
+[李永忠 制度反腐理论的先行者 －－－李乾元 上将](https://github.com/cdpinfo/info/wiki/%E6%9D%8E%E6%B0%B8%E5%BF%A0-%E5%88%B6%E5%BA%A6%E5%8F%8D%E8%85%90%E7%90%86%E8%AE%BA%E7%9A%84%E5%85%88%E8%A1%8C%E8%80%85----%EF%BC%8D%EF%BC%8D%EF%BC%8D%E6%9D%8E%E4%B9%BE%E5%85%83-%E4%B8%8A%E5%B0%86)
 
-解放军陆军第42集团军政委陈杰传于5日自杀身亡，张文台上将的女婿。
+
+[ 解放军陆军第42集团军政委陈杰传于5日自杀身亡，张文台上将的女婿。](https://github.com/cdpinfo/info/wiki/%E8%A7%A3%E6%94%BE%E5%86%9B%E9%99%86%E5%86%9B%E7%AC%AC42%E9%9B%86%E5%9B%A2%E5%86%9B%E6%94%BF%E5%A7%94%E9%99%88%E6%9D%B0%E4%BC%A0%E4%BA%8E5%E6%97%A5%E8%87%AA%E6%9D%80%E8%BA%AB%E4%BA%A1%EF%BC%8C%E5%BC%A0%E6%96%87%E5%8F%B0%E4%B8%8A%E5%B0%86%E7%9A%84%E5%A5%B3%E5%A9%BF%E3%80%82)
