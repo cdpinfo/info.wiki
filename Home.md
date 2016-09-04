@@ -1,7 +1,7 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
-
+[安邦之谜：村民股东、白手套和隐匿的权贵](https://github.com/cdpinfo/info/wiki/%E5%AE%89%E9%82%A6%E4%B9%8B%E8%B0%9C%EF%BC%9A%E6%9D%91%E6%B0%91%E8%82%A1%E4%B8%9C%E3%80%81%E7%99%BD%E6%89%8B%E5%A5%97%E5%92%8C%E9%9A%90%E5%8C%BF%E7%9A%84%E6%9D%83%E8%B4%B5)
 
 [李永忠 制度反腐理论的先行者 －－－李乾元 上将](https://github.com/cdpinfo/info/wiki/%E6%9D%8E%E6%B0%B8%E5%BF%A0-%E5%88%B6%E5%BA%A6%E5%8F%8D%E8%85%90%E7%90%86%E8%AE%BA%E7%9A%84%E5%85%88%E8%A1%8C%E8%80%85----%EF%BC%8D%EF%BC%8D%EF%BC%8D%E6%9D%8E%E4%B9%BE%E5%85%83-%E4%B8%8A%E5%B0%86)
 
