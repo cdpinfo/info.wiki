@@ -1,6 +1,8 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+[王明方是被武长顺毒死的？](https://github.com/cdpinfo/info/wiki/%E7%8E%8B%E6%98%8E%E6%96%B9%E6%98%AF%E8%A2%AB%E6%AD%A6%E9%95%BF%E9%A1%BA%E6%AF%92%E6%AD%BB%E7%9A%84%EF%BC%9F)
+
 
 [李克强姚洋: 不缺少经济增长点](https://github.com/cdpinfo/info/wiki/%E6%9D%8E%E5%85%8B%E5%BC%BA%E5%A7%9A%E6%B4%8B:--%E4%B8%8D%E7%BC%BA%E5%B0%91%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E7%82%B9)
 
