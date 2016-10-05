@@ -1,6 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+
+[方竹笋讣告](https://github.com/cdpinfo/info/wiki/%E6%96%B9%E7%AB%B9%E7%AC%8B%E8%AE%A3%E5%91%8A)
+
 [王明方是被武长顺毒死的？](https://github.com/cdpinfo/info/wiki/%E7%8E%8B%E6%98%8E%E6%96%B9%E6%98%AF%E8%A2%AB%E6%AD%A6%E9%95%BF%E9%A1%BA%E6%AF%92%E6%AD%BB%E7%9A%84%EF%BC%9F)
 
 
