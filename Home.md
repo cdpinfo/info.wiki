@@ -1,6 +1,6 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
-
+[刘亚洲胞弟刘亚伟: 习近平对政治改革是相当认真的](https://github.com/cdpinfo/info/wiki/%E5%88%98%E4%BA%9A%E6%B4%B2%E8%83%9E%E5%BC%9F%E5%88%98%E4%BA%9A%E4%BC%9F:-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E6%94%BF%E6%B2%BB%E6%94%B9%E9%9D%A9%E6%98%AF%E7%9B%B8%E5%BD%93%E8%AE%A4%E7%9C%9F%E7%9A%84)
 
 [方竹笋讣告](https://github.com/cdpinfo/info/wiki/%E6%96%B9%E7%AB%B9%E7%AC%8B%E8%AE%A3%E5%91%8A)
 
