@@ -1,5 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+[首届野三坡中国经济论坛 陈清泰批《企业法》：立意就是政企不分](https://github.com/cdpinfo/info/wiki/%E9%A6%96%E5%B1%8A%E9%87%8E%E4%B8%89%E5%9D%A1%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%AE%BA%E5%9D%9B-%E9%99%88%E6%B8%85%E6%B3%B0%E6%89%B9%E3%80%8A%E4%BC%81%E4%B8%9A%E6%B3%95%E3%80%8B%EF%BC%9A%E7%AB%8B%E6%84%8F%E5%B0%B1%E6%98%AF%E6%94%BF%E4%BC%81%E4%B8%8D%E5%88%86)
+
+
 [刘亚洲胞弟刘亚伟: 习近平对政治改革是相当认真的](https://github.com/cdpinfo/info/wiki/%E5%88%98%E4%BA%9A%E6%B4%B2%E8%83%9E%E5%BC%9F%E5%88%98%E4%BA%9A%E4%BC%9F:-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E6%94%BF%E6%B2%BB%E6%94%B9%E9%9D%A9%E6%98%AF%E7%9B%B8%E5%BD%93%E8%AE%A4%E7%9C%9F%E7%9A%84)
 
 [方竹笋讣告](https://github.com/cdpinfo/info/wiki/%E6%96%B9%E7%AB%B9%E7%AC%8B%E8%AE%A3%E5%91%8A)
