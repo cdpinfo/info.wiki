@@ -3,7 +3,7 @@
 
 
 
-[江泽民“三个代表”中宪政思想](https://seeddxyy.wordpress.com/2017/05/27/%e4%b8%89%e4%b8%aa%e4%bb%a3%e8%a1%a8%e6%80%9d%e6%83%b3%e4%b8%ad%e5%9b%bd%e5%ae%aa%e6%94%bf%e5%88%9b%e6%96%b0%e4%b9%8b%e5%9f%ba%e7%a1%80/)
+[江泽民幕僚们：“三个代表”中宪政思想](https://seeddxyy.wordpress.com/2017/05/27/%e4%b8%89%e4%b8%aa%e4%bb%a3%e8%a1%a8%e6%80%9d%e6%83%b3%e4%b8%ad%e5%9b%bd%e5%ae%aa%e6%94%bf%e5%88%9b%e6%96%b0%e4%b9%8b%e5%9f%ba%e7%a1%80/)
 
 
 
