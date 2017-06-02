@@ -1,6 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+[重庆市副市长何挺简历被撤下](http://ghg3.forums3.com/topic-t1182.html)
+
+
 [江苏帮打砸东北几十年   王岐山用陈吉宁乃狠招](https://github.com/cdpinfo/info/wiki/09754%E2%84%96%E9%99%88%E5%90%89%E5%AE%81%E6%8E%A5%E8%94%A1%E5%A5%87-%E5%8C%AA%E5%A4%B7%E6%89%80%E6%80%9D%E9%99%88%E8%87%B3%E7%AB%8B%E5%A4%8F%E7%90%BC%E5%90%B9%E4%BB%BB%E8%81%8C%E5%B9%B4%E9%99%90%E4%B9%8B%E6%94%BF%E6%B2%BB%E8%A7%84%E7%9F%A9)
 
 [江泽民幕僚们：“三个代表”中宪政思想](https://seeddxyy.wordpress.com/2017/05/27/%e4%b8%89%e4%b8%aa%e4%bb%a3%e8%a1%a8%e6%80%9d%e6%83%b3%e4%b8%ad%e5%9b%bd%e5%ae%aa%e6%94%bf%e5%88%9b%e6%96%b0%e4%b9%8b%e5%9f%ba%e7%a1%80/)
