@@ -12,6 +12,9 @@
 
 [所谓的“民运人士”不是特务就是骗子！ Gang Liu Gang Liu](https://github.com/cdpinfo/info/wiki/09784%E2%84%96%E6%89%80%E8%B0%93%E7%9A%84%E2%80%9C%E6%B0%91%E8%BF%90%E4%BA%BA%E5%A3%AB%E2%80%9D%E4%B8%8D%E6%98%AF%E7%89%B9%E5%8A%A1%E5%B0%B1%E6%98%AF%E9%AA%97%E5%AD%90%EF%BC%81-Gang-Liu--Gang-Liu)
 
+![](http://showwe.tw/mbrpic/jt0008jt0008@outlook.com/5677_index.jpg)
+
+
 
 ![](http://showwe.tw/mbrpic/jt0008jt0008@outlook.com/5430_index.jpg)
 
