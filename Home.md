@@ -1,5 +1,7 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+[官媒字里行间，暗指吴小晖涉金融政变](https://weedftt5.wordpress.com/blog/)
+
 
 [重庆市副市长何挺简历被撤下](http://ghg3.forums3.com/topic-t1182.html)
 
