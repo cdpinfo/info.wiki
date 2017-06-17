@@ -2,6 +2,7 @@
 
 
 适逢习近平64岁大寿 江苏丰县幼园爆炸姓许男在家中墙上写着「国家犯罪国家灭」、「民族犯罪民族亡」等字句。
+
 ![https://s-media-cache-ak0.pinimg.com/564x/c8/ad/69/c8ad69bf373c0cc41ec289794a5fc127.jpg](https://s-media-cache-ak0.pinimg.com/564x/c8/ad/69/c8ad69bf373c0cc41ec289794a5fc127.jpg)
 
 [官媒字里行间，暗指吴小晖涉金融政变](https://weedftt5.wordpress.com/blog/)
