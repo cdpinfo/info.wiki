@@ -1,5 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+
+![https://s-media-cache-ak0.pinimg.com/564x/c8/ad/69/c8ad69bf373c0cc41ec289794a5fc127.jpg](https://s-media-cache-ak0.pinimg.com/564x/c8/ad/69/c8ad69bf373c0cc41ec289794a5fc127.jpg)
+
 [官媒字里行间，暗指吴小晖涉金融政变](https://weedftt5.wordpress.com/blog/)
 
 
