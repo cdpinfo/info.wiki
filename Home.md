@@ -1,7 +1,7 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
-[本月7日中紀委監察部機關召開部署推進會 無提王岐山有出席](https://seeddxyy.wordpress.com/2017/06/18/%e6%9c%ac%e6%9c%887%e6%97%a5%e4%b8%ad%e7%b4%80%e5%a7%94%e7%9b%a3%e5%af%9f%e9%83%a8%e6%a9%9f%e9%97%9c%e5%8f%ac%e9%96%8b%e9%83%a8%e7%bd%b2%e6%8e%a8%e9%80%b2%e6%9c%83-%e7%84%a1%e6%8f%90%e7%8e%8b/)民族亡」等字句。
+习近平生日江苏幼儿园爆炸真吓人 相比之下郭文貴喷粪王岐山不算事
 
 ![https://s-media-cache-ak0.pinimg.com/564x/c8/ad/69/c8ad69bf373c0cc41ec289794a5fc127.jpg](https://s-media-cache-ak0.pinimg.com/564x/c8/ad/69/c8ad69bf373c0cc41ec289794a5fc127.jpg)
 
