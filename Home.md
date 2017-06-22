@@ -6,6 +6,8 @@
 ![https://s-media-cache-ak0.pinimg.com/564x/c8/ad/69/c8ad69bf373c0cc41ec289794a5fc127.jpg](https://s-media-cache-ak0.pinimg.com/564x/c8/ad/69/c8ad69bf373c0cc41ec289794a5fc127.jpg)
 
 
+[大连万达股债“双杀” 复星、海航等被“传染”](http://ghg3.forums3.com/topic-t1265.html)
+
 ![王岐山姚庆吐脏----海航这架787梦想商务机变成公务机](https://github.com/cdpinfo/info/wiki/09840№王岐山姚庆吐脏----海航这架787梦想商务机变成公务机)
 
 [官媒字里行间，暗指吴小晖涉金融政变](https://weedftt5.wordpress.com/blog/)
