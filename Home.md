@@ -1,5 +1,7 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+霉运王岐山将军的民运特务们诱拐了低学历郭文贵，故事漏洞百出 ，休息能力匮乏。
+
 
 [苑玉宝任海航陈峰总务秘书兼保镖 光跑车就换了N辆](ghg3.forums3.com/post1306.html)
 
