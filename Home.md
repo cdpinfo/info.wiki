@@ -1,5 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+频频熊抱特朗普盛情会莫迪来者不善 王岐山习近平坐危机不改革汉人面临国破家亡
+![http://showwe.tw/mbrpic/jt0008jt0008@outlook.com/6091_index.jpg](http://showwe.tw/mbrpic/jt0008jt0008@outlook.com/6091_index.jpg)
+
 习近平王岐山之反腐 迄今为止基本替温家宝黄丽满干
 
 
