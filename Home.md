@@ -1,5 +1,8 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+习近平主持中央政治局会议 审议《关于巡视31所中管高校党委情况的专题报告》  王岐山自清吗
+http://news.ifeng.com/a/20170628/51337919_0.shtml
+
 
 频频熊抱特朗普盛情会莫迪来者不善 王岐山习近平坐危机不改革汉人面临国破家亡
 ![http://showwe.tw/mbrpic/jt0008jt0008@outlook.com/6091_index.jpg](http://showwe.tw/mbrpic/jt0008jt0008@outlook.com/6091_index.jpg)
