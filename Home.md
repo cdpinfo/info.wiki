@@ -1,6 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+![香港多个团体示威 呼吁王岐山习近平立即释放刘晓波](https://s-media-cache-ak0.pinimg.com/564x/aa/a7/eb/aaa7eb8271fa2f9528ba37941f5d6817.jpg)
+
+
 [美国财政部制裁丹东银行 涉替北韩非法洗钱](http://ghg3.forums3.com/topic-t1299.html)
 
 
