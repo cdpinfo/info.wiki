@@ -1,5 +1,6 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+林尚立已担任中央政策研究室秘书长
 
 王岐山李长春刘云山習近平人馬交錯中纪委，楊曉超朱国贤徐令義嘎咕
 
