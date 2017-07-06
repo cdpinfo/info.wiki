@@ -1,6 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+王岐山李长春刘云山習近平人馬交錯中纪委，楊曉超朱国贤徐令義嘎咕
+
+
 江泽民不是纯正江派 平民高知巨富徐匡迪温家宝李长春最三个代表
 ![http://www.wenxuecity.com/upload/album/d0/7a/3f/21ed63f44373yqMg6awF.jpg](http://www.wenxuecity.com/upload/album/d0/7a/3f/21ed63f44373yqMg6awF.jpg)
 
