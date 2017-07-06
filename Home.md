@@ -1,6 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+江泽民不是纯正江派 平民高知巨富徐匡迪温家宝李长春最三个代表
+![http://www.wenxuecity.com/upload/album/d0/7a/3f/21ed63f44373yqMg6awF.jpg](http://www.wenxuecity.com/upload/album/d0/7a/3f/21ed63f44373yqMg6awF.jpg)
+
+
 随西方政策专门打击普戈王岐山不符合自己的利益啊    郭文贵成了美国特务啊
 
 
