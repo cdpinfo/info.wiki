@@ -1,5 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+德国当地时间7月5日19时，德国总统施泰因迈尔在柏林举办晚宴招待习大大，海航集团董事局主席陈峰作为中国唯一企业家代表受邀出席了晚宴，并受习大大夫妇接见。
+![http://ghg3.forums3.com/download/file.php?id=32&sud=42764](http://ghg3.forums3.com/download/file.php?id=32&sud=42764)
+
+
 一个由波兰和克罗地亚倡导成立的涉及波罗的海、黑海、亚得里亚海地区十几个中东欧国家的论坛上,特朗普将发表演讲...
 
 
