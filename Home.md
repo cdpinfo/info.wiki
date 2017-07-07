@@ -1,5 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+美国众议院共和党党鞭史蒂夫·斯卡莱斯枪伤病情加重，5日重新转入重症监护室ICU。6月13日，国会棒球练习赛上发生枪击案，斯卡莱斯和两名安保人员受伤。 
+
+
+
 德国当地时间7月5日19时，德国总统施泰因迈尔在柏林举办晚宴招待习大大，海航集团董事局主席陈峰作为中国唯一企业家代表受邀出席了晚宴，并受习大大夫妇接见。
 ![http://ghg3.forums3.com/download/file.php?id=32&sud=42764](http://ghg3.forums3.com/download/file.php?id=32&sud=42764)
 
