@@ -1,7 +1,11 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+特朗普从波兰等寻对欧天然气出口削弱俄能源主导 被围堵普京枯槁啦
 
-  枪挑红五毛19 hours ago 夏业良，章立凡是共产党五毛 Reply 48   View all 4 replies    Vb Kooper13 hours ago 畫政治漫畫的變態辣椒，還有溫雲超 Reply 1    
+
+
+  枪挑红五毛19 hours ago 
+夏业良，章立凡是共产党五毛 Reply 48   View all 4 replies    Vb Kooper13 hours ago 畫政治漫畫的變態辣椒，還有溫雲超 Reply 1    
 
 美国众议院共和党党鞭史蒂夫·斯卡莱斯枪伤病情加重，5日重新转入重症监护室ICU。6月13日，国会棒球练习赛上发生枪击案，斯卡莱斯和两名安保人员受伤。 
 
