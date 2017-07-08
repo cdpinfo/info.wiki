@@ -1,5 +1,8 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+![https://s-media-cache-ak0.pinimg.com/564x/87/2a/d0/872ad08fd5b6d013491fdd5d997d31ad.jpg](https://s-media-cache-ak0.pinimg.com/564x/87/2a/d0/872ad08fd5b6d013491fdd5d997d31ad.jpg)
+
+
 特朗普从波兰等寻对欧天然气出口削弱俄能源主导 被围堵普京枯槁啦
 
 
