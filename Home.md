@@ -1,5 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+特朗普增兵阿富汗近新疆 ，特务专访卡尔扎伊： 美军在阿富汗另有目的
+http://ghg3.forums3.com/topic-t1355.html
+
+
 ![https://s-media-cache-ak0.pinimg.com/564x/87/2a/d0/872ad08fd5b6d013491fdd5d997d31ad.jpg](https://s-media-cache-ak0.pinimg.com/564x/87/2a/d0/872ad08fd5b6d013491fdd5d997d31ad.jpg)
 
 
