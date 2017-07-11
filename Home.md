@@ -1,5 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+董建华家族338亿卖了东方海外
+
+王健林万达竟然借融创296亿收购自己
+
+
 
 ![http://ghg3.forums3.com/download/file.php?id=33&sud=42764](http://ghg3.forums3.com/download/file.php?id=33&sud=42764)
 
