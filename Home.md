@@ -1,5 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+汪玉凯：中国治理结构变革可从县域起步
+http://ghg3.forums3.com/topic-t1362.html
+
 董建华家族338亿卖了东方海外
 
 王健林万达竟然借融创296亿收购自己
