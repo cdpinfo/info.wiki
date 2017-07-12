@@ -1,6 +1,8 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+以国家治理现代化推进中国政治发展
 
+https://seeddxyy.wordpress.com/2017/07/12/%e4%bb%a5%e5%9b%bd%e5%ae%b6%e6%b2%bb%e7%90%86%e7%8e%b0%e4%bb%a3%e5%8c%96%e6%8e%a8%e8%bf%9b%e4%b8%ad%e5%9b%bd%e6%94%bf%e6%b2%bb%e5%8f%91%e5%b1%95/
 
 珳郭文贵赞美孙政才教授 似乎是特朗普李显龙贾庆林温家宝对十九大的期待嘛
 
