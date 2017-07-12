@@ -1,6 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+
+珳郭文贵赞美孙政才教授 似乎是特朗普李显龙贾庆林温家宝对十九大的期待嘛
+
+
 汪玉凯：中国治理结构变革可从县域起步
 http://ghg3.forums3.com/topic-t1362.html
 
