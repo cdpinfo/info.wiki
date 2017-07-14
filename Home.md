@@ -1,5 +1,12 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+
+王安，明神宗皇宫太监，河北省雄县人
+http://baike.baidu.com/item/王安/3761815
+
+
+
 ![http://p2.ifengimg.com/a/2017_28/cbd29b0b10e8e8c_size27_w641_h525.jpg](http://p2.ifengimg.com/a/2017_28/cbd29b0b10e8e8c_size27_w641_h525.jpg)
 
 小川普为何敢自曝“通俄”邮件 危机特朗普可能打朝鲜脱困啊
