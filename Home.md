@@ -1,5 +1,7 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+温和派追捧孙政才教授 曾多次一天会见数名大员
+![https://s-media-cache-ak0.pinimg.com/564x/67/aa/e6/67aae6dd3bd56fa8e4098f51f04cbb89.jpg](https://s-media-cache-ak0.pinimg.com/564x/67/aa/e6/67aae6dd3bd56fa8e4098f51f04cbb89.jpg)
 
 
 王安，明神宗皇宫太监，河北省雄县人
