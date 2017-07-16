@@ -1,5 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+方正证券的研究数据显示，银行表内杠杆，由2013年的14.99倍增长到2016年底的18.79倍；表外杠杆，由2.01倍增长至4.92倍；券商杠杆，由2014年底的8.63倍增长到2016年底的10.72倍；保险杠杆，由2014年底的7.04倍增长至2017年1季度的8.18倍。
+
+
 温和派追捧孙政才教授 曾多次一天会见数名大员
 ![https://s-media-cache-ak0.pinimg.com/564x/67/aa/e6/67aae6dd3bd56fa8e4098f51f04cbb89.jpg](https://s-media-cache-ak0.pinimg.com/564x/67/aa/e6/67aae6dd3bd56fa8e4098f51f04cbb89.jpg)
 
