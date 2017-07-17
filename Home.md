@@ -1,5 +1,7 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+6月外汇占款余额减少343.15亿元 连续第20个月下降
+
 
 ![http://www.rujiazg.com/upload/img/2012725142525342.jpg](http://www.rujiazg.com/upload/img/2012725142525342.jpg)
 
