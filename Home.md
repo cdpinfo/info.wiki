@@ -1,5 +1,14 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+歐央行破例向持德銀少於10%的海航、卡達王室進行評估 - 財華社
+www.finet.hk/Newscenter/news.../596c8880e4b0d1966a29ac20
+Translate this page
+19 hours ago - 據南德日報，歐央行考慮對持有德銀股份近10%的海航和卡達進行特別評估，意在確定二者投資的可靠性、是否參與洗錢等非法交易。特別評估僅針對持股比例超10% ...
+
+
+
+
 6月外汇占款余额减少343.15亿元 连续第20个月下降
 
 
