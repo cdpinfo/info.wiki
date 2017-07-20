@@ -1,6 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+新军事科学院、国防大学、国防科技大学的将军学历提高，贾廷安帮押习近平。
+http://news.ifeng.com/a/20170719/51460747_0.shtml
+
 歐央行破例向持德銀少於10%的海航、卡達王室進行評估 - 財華社
 www.finet.hk/Newscenter/news.../596c8880e4b0d1966a29ac20
 Translate this page
