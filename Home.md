@@ -1,5 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+张天明等人来京非法聚集 警方已采取刑事强制措施
+![http://cms-bucket.nosdn.127.net/17a90c89226044a6bf0c51bfc50884e220170724223940.jpeg?imageView&thumbnail=550x0](http://cms-bucket.nosdn.127.net/17a90c89226044a6bf0c51bfc50884e220170724223940.jpeg?imageView&thumbnail=550x0)
+
 本报讯 （记者 杨帆）7月23日，市委书记陈敏尔，市委副书记、市长张国清，市人大常委会主任张轩在渝会见由全国人大常委会港澳基本法委员会主任李飞率领的港澳基本法委员会委员一行。双方就贯彻“一国两制”方针，深化渝港、渝澳交流合作交换了意见。
 
 
