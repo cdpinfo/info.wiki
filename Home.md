@@ -1,6 +1,12 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+@1938周思源
+思源言政3067：孙政才落马再次证明“谣言非谣”。人们的冷漠、讥讽、无所谓，反映了可怕的反腐麻木症。五六年前满怀希望的热情已很难再看到。这种没有真正选举、新闻监督、司法独立的锦衣卫式“带走调查”，能够杜绝贪腐么？ ​​​​
+
+
+
+
 张天明等人来京非法聚集 警方已采取刑事强制措施
 ![http://cms-bucket.nosdn.127.net/17a90c89226044a6bf0c51bfc50884e220170724223940.jpeg?imageView&thumbnail=550x0](http://cms-bucket.nosdn.127.net/17a90c89226044a6bf0c51bfc50884e220170724223940.jpeg?imageView&thumbnail=550x0)
 
