@@ -1,5 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+《将改革进行到底》中黄兴国瘦了
+![http://cms-bucket.nosdn.127.net/catchpic/5/54/548a66d284edbafa3b64342d8b49209b.jpg?imageView&thumbnail=550x0](http://cms-bucket.nosdn.127.net/catchpic/5/54/548a66d284edbafa3b64342d8b49209b.jpg?imageView&thumbnail=550x0)
+
+
+
 
 @1938周思源
 思源言政3067：孙政才落马再次证明“谣言非谣”。人们的冷漠、讥讽、无所谓，反映了可怕的反腐麻木症。五六年前满怀希望的热情已很难再看到。这种没有真正选举、新闻监督、司法独立的锦衣卫式“带走调查”，能够杜绝贪腐么？ ​​​​
