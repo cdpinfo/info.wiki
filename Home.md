@@ -1,8 +1,15 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+
+
 《将改革进行到底》中黄兴国瘦了
 ![http://cms-bucket.nosdn.127.net/catchpic/5/54/548a66d284edbafa3b64342d8b49209b.jpg?imageView&thumbnail=550x0](http://cms-bucket.nosdn.127.net/catchpic/5/54/548a66d284edbafa3b64342d8b49209b.jpg?imageView&thumbnail=550x0)
 
+
+小狗子们低学历脑袋臭 跟梢 跟梢 被金重齐杀了 炮灰 出新闻被利用还不知道自己怎么死的 垃圾
+
+![https://s-media-cache-ak0.pinimg.com/564x/fb/8a/1c/fb8a1c43b5f2be304b16d6bbfb341384.jpg](https://s-media-cache-ak0.pinimg.com/564x/fb/8a/1c/fb8a1c43b5f2be304b16d6bbfb341384.jpg)
 
 
 
