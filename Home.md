@@ -1,5 +1,7 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+![https://pbs.twimg.com/media/DFtpFQ7XsAQI3eM.jpg](https://pbs.twimg.com/media/DFtpFQ7XsAQI3eM.jpg)
+
 
 MIKE POMPEO: CHINA TOPS RUSSIA & IRAN AS BIGGEST LONG-TERM THREAT TO US﻿
 https://www.youtube.com/watch?v=L8Nwfnoc8v8
