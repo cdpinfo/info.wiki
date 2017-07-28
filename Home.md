@@ -1,5 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+
+习近平在省部级主要领导干部“学习习近平总书记重要讲话精神，迎接党的十九大”专题研讨班开班式上发表重要讲话
+
 ![https://pbs.twimg.com/media/DFtpFQ7XsAQI3eM.jpg](https://pbs.twimg.com/media/DFtpFQ7XsAQI3eM.jpg)
 
 
