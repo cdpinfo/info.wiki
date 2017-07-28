@@ -1,9 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 重庆日报:把思想统一到中央审查孙政才决定上来
+
 http://www.cqrb.cn/html/cqrb/2017-07/28/001/content_175012.htm
 
-
+![http://www.cqrb.cn/html/cqrb/2017-07/28/001/cqrb20170728001_b.jpg](http://www.cqrb.cn/html/cqrb/2017-07/28/001/cqrb20170728001_b.jpg)
 
 习近平在省部级主要领导干部“学习习近平总书记重要讲话精神，迎接党的十九大”专题研讨班开班式上发表重要讲话
 
