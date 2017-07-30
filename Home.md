@@ -1,5 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+中印边界Dokalam(在印度称为Doka La)军事对峙  中国驻印使馆外发生抗议 
+![http://www.jlonline.com/d/file/shehuixinwen/20170730/f79e040de584f9c5f45aacb9f2c30c4b.jpg](http://www.jlonline.com/d/file/shehuixinwen/20170730/f79e040de584f9c5f45aacb9f2c30c4b.jpg)
+
+
 太子党钟山商务部党组，坚决拥护党中央对孙政才同志立案审查的决定
 
 最高人民法院党组召开会议 周强江必新未批孙政才
