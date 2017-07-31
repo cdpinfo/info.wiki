@@ -1,6 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+在中國現有制度下，習近平、王岐山兩大最強實力人物之間似乎也在進行 ...
+http://blog.udn.com/alpineatks/107559729
+
+
 中印边界Dokalam(在印度称为Doka La)军事对峙  中国驻印使馆外发生抗议 
 ![http://www.jlonline.com/d/file/shehuixinwen/20170730/f79e040de584f9c5f45aacb9f2c30c4b.jpg](http://www.jlonline.com/d/file/shehuixinwen/20170730/f79e040de584f9c5f45aacb9f2c30c4b.jpg)
 
