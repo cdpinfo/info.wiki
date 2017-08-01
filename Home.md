@@ -1,6 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+ChinaRen网站周云帆为科技部信息中心主任
+
+
 黑龙江省农业委员会副主任、党组成员，省扶贫办原党组书记、主任张希良涉嫌严重违纪，目前正接受组织审查。
 
 
