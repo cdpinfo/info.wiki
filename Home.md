@@ -1,8 +1,7 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
-在中國現有制度下，習近平、王岐山兩大最強實力人物之間似乎也在進行 ...
-http://blog.udn.com/alpineatks/107559729
+黑龙江省农业委员会副主任、党组成员，省扶贫办原党组书记、主任张希良涉嫌严重违纪，目前正接受组织审查。
 
 
 中印边界Dokalam(在印度称为Doka La)军事对峙  中国驻印使馆外发生抗议 
