@@ -1,5 +1,11 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+胡温李克强胡春华刘奇葆刘云山吴志明力阻习抬高自己 新华社重磅连续压王岐山帮
+
+![https://s-media-cache-ak0.pinimg.com/564x/4d/b0/98/4db098b53bd41df52f041933d46010c5.jpg](https://s-media-cache-ak0.pinimg.com/564x/4d/b0/98/4db098b53bd41df52f041933d46010c5.jpg)
+
+
+
 
 习王推习近平思想失败  ，幕僚呼坚定中国特色社会主义
 ![https://s-media-cache-ak0.pinimg.com/564x/fb/c1/0b/fbc10b05408433f2c5f06a0204cacf84.jpg](https://s-media-cache-ak0.pinimg.com/564x/fb/c1/0b/fbc10b05408433f2c5f06a0204cacf84.jpg)
