@@ -1,5 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+浙江党员干部热议县域发展的嘉善经验 胡海峰
+![http://ghg3.forums3.com/download/file.php?id=38&sud=42764](http://ghg3.forums3.com/download/file.php?id=38&sud=42764)
+
+
+
 胡温李克强胡春华刘奇葆刘云山吴志明力阻习抬高自己 新华社重磅连续压王岐山帮
 
 ![https://s-media-cache-ak0.pinimg.com/564x/4d/b0/98/4db098b53bd41df52f041933d46010c5.jpg](https://s-media-cache-ak0.pinimg.com/564x/4d/b0/98/4db098b53bd41df52f041933d46010c5.jpg)
