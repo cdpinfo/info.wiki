@@ -1,5 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+【王岐山李长春内讧】马化腾被点名  市值蒸發逾1,500億
+https://www.sohu.com/a/163901101_643591
+
+
 浙江党员干部热议县域发展的嘉善经验 胡海峰
 ![http://ghg3.forums3.com/download/file.php?id=38&sud=42764](http://ghg3.forums3.com/download/file.php?id=38&sud=42764)
 
