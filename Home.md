@@ -1,6 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+老领导们压王岐山习近平颓 重庆恢复了孙政才对薄的话语
+![http://ghg3.forums3.com/download/file.php?id=45&sud=42764](http://ghg3.forums3.com/download/file.php?id=45&sud=42764)
+
+
 【快讯】美联社11日消息，美国高级外交官被曝与朝鲜进行了长达数月的幕后外交。双方曾就6月份释放美国大学生瓦姆比尔的事宜进行讨论，并且彼此间的联系仍在继续。 
 ![http://ghg3.forums3.com/download/file.php?id=42&sud=42764](http://ghg3.forums3.com/download/file.php?id=42&sud=42764)
 
