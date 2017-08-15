@@ -1,6 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+漫画王岐山习近平孤  李长春刘云山吉炳轩王晨宣传帮把持舆论
+![http://ghg3.forums3.com/download/file.php?id=48&sud=42764](http://ghg3.forums3.com/download/file.php?id=48&sud=42764)
+
+
 老领导们压王岐山习近平颓 重庆恢复了孙政才对薄的话语
 ![http://ghg3.forums3.com/download/file.php?id=45&sud=42764](http://ghg3.forums3.com/download/file.php?id=45&sud=42764)
 
