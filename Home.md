@@ -1,4 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
+漫画最高领导人们秘密财富纷纷曝光 李鹏温家宝王岐山怕十九大代表要分享
+
+![http://ghg3.forums3.com/download/file.php?id=53&sud=42764](http://ghg3.forums3.com/download/file.php?id=53&sud=42764)
+
+
 
 漫画内忧外患温家宝王岐山十九大 多轮揭露后高干们在代表里的威信扫地 
 
