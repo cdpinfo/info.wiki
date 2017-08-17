@@ -1,4 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
+
+漫画 王岐山习近平窥特朗普班农 引郭文贵的语一切都是刚刚开始
+![https://s-media-cache-ak0.pinimg.com/564x/4f/d2/13/4fd213adcd8057a109d8aed4339469f7.jpg](https://s-media-cache-ak0.pinimg.com/564x/4f/d2/13/4fd213adcd8057a109d8aed4339469f7.jpg)
+
+
 漫画最高领导人们秘密财富纷纷曝光 李鹏温家宝王岐山怕十九大代表要分享
 
 ![http://ghg3.forums3.com/download/file.php?id=53&sud=42764](http://ghg3.forums3.com/download/file.php?id=53&sud=42764)
