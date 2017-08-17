@@ -1,5 +1,11 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+
+![http://ghg3.forums3.com/download/file.php?id=52&sud=42764](http://ghg3.forums3.com/download/file.php?id=52&sud=42764)
+
+
+
 漫画特朗普习近平造中美关系转折点  通电话后贸易调查引发撕破脸皮的互相攻击
 ![http://ghg3.forums3.com/download/file.php?id=50&sud=42764](http://ghg3.forums3.com/download/file.php?id=50&sud=42764)
 
