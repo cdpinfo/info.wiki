@@ -1,6 +1,6 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
-
+漫画内忧外患温家宝王岐山十九大 多轮揭露后高干们在代表里的威信扫地 
 
 ![http://ghg3.forums3.com/download/file.php?id=52&sud=42764](http://ghg3.forums3.com/download/file.php?id=52&sud=42764)
 
