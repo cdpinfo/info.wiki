@@ -11,7 +11,7 @@
 
 漫画最高领导人们秘密财富纷纷曝光 李鹏温家宝王岐山怕十九大代表要分享
 
-![http://ghg3.forums3.com/download/file.php?id=53&sud=42764](http://ghg3.forums3.com/download/file.php?id=53&sud=42764)
+![http://ghg3.forums3.com/download/file.php?id=57&sud=42764](http://ghg3.forums3.com/download/file.php?id=57&sud=42764)
 
 
 
