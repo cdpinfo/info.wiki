@@ -1,4 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
+
+漫画王岐山孙政才迷雾 只见栗战书蔡奇刘鹤最拥护习
+
+![http://ghg3.forums3.com/download/file.php?id=61&sud=42764](http://ghg3.forums3.com/download/file.php?id=61&sud=42764)
+
+
 漫画王岐山孙政才迷雾 胡锦涛江泽民干政权雾迷
 ![http://ghg3.forums3.com/download/file.php?id=56&sud=42764](http://ghg3.forums3.com/download/file.php?id=56&sud=42764)
 
