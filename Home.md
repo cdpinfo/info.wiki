@@ -1,5 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+漫画王岐山习近平张又侠军火差军心趹 洞朗又骑熊猫难下了
+
+![http://ghg3.forums3.com/download/file.php?id=63&sud=42764](http://ghg3.forums3.com/download/file.php?id=63&sud=42764)
+
+
 漫画 向纽约CIHANG转移资金丑闻 真扣王岐山马凯朱云来脑袋上就麻烦大了
 ![http://ghg3.forums3.com/download/file.php?id=62&sud=42764](http://ghg3.forums3.com/download/file.php?id=62&sud=42764)
 
