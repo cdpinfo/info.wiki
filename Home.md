@@ -1,5 +1,11 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+图文影射王岐山？郎平爱将确诊左膝韧带断裂！女排暴力副攻恐退役
+![https://i.pinimg.com/564x/45/f9/8e/45f98e8d329115da12188138461ef893.jpg](https://i.pinimg.com/564x/45/f9/8e/45f98e8d329115da12188138461ef893.jpg)
+
+
+
 漫画特朗普班农路线 和习近平王岐山帮新冷战在所难免
 
 ![https://s-media-cache-ak0.pinimg.com/564x/d3/eb/58/d3eb58afe5b04d00fc6de5d19f5d6a26.jpg](https://s-media-cache-ak0.pinimg.com/564x/d3/eb/58/d3eb58afe5b04d00fc6de5d19f5d6a26.jpg)
