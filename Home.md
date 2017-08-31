@@ -1,5 +1,13 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+【韩正一周】平衡术--上观 - 解放日报
+www.jfdaily.com › 政情
+Translate this page
+23 hours ago - 韩正又一次提到了共享单车。 8月25日，韩正在上海市公安局调研。这是他进入8月中旬后密集调研的一站。在谈论了“五违四必”整治、交通大整治后，韩正提出，共享 ...
+
+
+
+
 
 图文影射王岐山？郎平爱将确诊左膝韧带断裂！女排暴力副攻恐退役
 ![https://i.pinimg.com/564x/45/f9/8e/45f98e8d329115da12188138461ef893.jpg](https://i.pinimg.com/564x/45/f9/8e/45f98e8d329115da12188138461ef893.jpg)
