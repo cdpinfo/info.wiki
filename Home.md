@@ -1,9 +1,9 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
-
+可能王岐山在纽约CIHANG存了很多录像   政治局扩大会议不敢揪
 ![http://ghg3.forums3.com/download/file.php?id=112&sud=42764](http://ghg3.forums3.com/download/file.php?id=112&sud=42764)
 
-
+http://ghg3.forums3.com/topic-t1641.html
 
 
 侠客岛似说7·26会议王岐山认错在高层内讧过度 包括孙政才案
