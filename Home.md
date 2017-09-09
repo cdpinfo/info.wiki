@@ -1,6 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+![http://ghg3.forums3.com/download/file.php?id=112&sud=42764](http://ghg3.forums3.com/download/file.php?id=112&sud=42764)
+
+
+
 
 侠客岛似说7·26会议王岐山认错在高层内讧过度 包括孙政才案
 ![https://i.pinimg.com/564x/74/5c/3d/745c3dcf3f0928f3f08e9ffe0afccc91.jpg](https://i.pinimg.com/564x/74/5c/3d/745c3dcf3f0928f3f08e9ffe0afccc91.jpg)
