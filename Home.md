@@ -1,5 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+漫画习近平杨洁篪范长龙貌合神离吗  印度干涉内政就忍了
+![https://i.pinimg.com/564x/a7/6d/df/a76ddf9f0d44d0c9d6c15837796d126b.jpg](https://i.pinimg.com/564x/a7/6d/df/a76ddf9f0d44d0c9d6c15837796d126b.jpg)
+
+
+
 可能王岐山在纽约CIHANG存了很多录像   政治局扩大会议不敢揪
 ![http://ghg3.forums3.com/download/file.php?id=112&sud=42764](http://ghg3.forums3.com/download/file.php?id=112&sud=42764)
 
