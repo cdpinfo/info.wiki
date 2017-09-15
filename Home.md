@@ -1,4 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
+
+
+![http://ghg3.forums3.com/download/file.php?id=151&sud=42764](http://ghg3.forums3.com/download/file.php?id=151&sud=42764)
+
+
+
 联合国安理会(UN Security Council)周一通过了迄今最为严厉的对朝制裁措施，并重申同意对涉嫌运输来自该国的禁运物资的船只进行识别和检查。但维持这种贸易流动的船只、人员和企业网络极不透明，这意味着如果国际社会想要成功实施禁运，将面临巨大挑战。
 其中涉及的数百艘船只由一些总部位于香港的公司所有和管理，在香港，与朝鲜做生意并不违法。公司注册信息显示，其中一些公司由朝鲜人经营，不过多数还是由中国公民经营。
 http://www.ftchinese.com/story/001074273
