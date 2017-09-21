@@ -1,5 +1,11 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+反腐孙政才王珉教授似出危机 王岐山托习近平的政工政治局帽子说事
+
+![https://i.pinimg.com/564x/dc/b0/17/dcb0176b3834071e040b96cf239bd597.jpg](https://i.pinimg.com/564x/dc/b0/17/dcb0176b3834071e040b96cf239bd597.jpg)
+
+
+
 北京帮和江苏帮仇于张百发李其炎李锡铭陈希同孟学农等   王岐山以打李伟人大主任吗
 ![http://ghg3.forums3.com/download/file.php?id=151&sud=42764](http://ghg3.forums3.com/download/file.php?id=151&sud=42764)
 
