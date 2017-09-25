@@ -1,6 +1,8 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+孙政才案让分裂潳 今年开学温家宝没出来中小学讲课
+![https://i.pinimg.com/564x/ae/ec/92/aeec9205b9a270c2cfe0dffaaa13667e.jpg](https://i.pinimg.com/564x/ae/ec/92/aeec9205b9a270c2cfe0dffaaa13667e.jpg)
 
 太子党随张木生张金昌不被信任了 26个月以来武警部队已经三次换参谋长
 ![https://i.pinimg.com/564x/7d/89/89/7d89897deb8f233bc5a773743483685a.jpg](https://i.pinimg.com/564x/7d/89/89/7d89897deb8f233bc5a773743483685a.jpg)
