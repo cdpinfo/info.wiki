@@ -4,9 +4,9 @@
 孙政才案让分裂潳 今年开学温家宝没出来中小学讲课
 ![https://i.pinimg.com/564x/ae/ec/92/aeec9205b9a270c2cfe0dffaaa13667e.jpg](https://i.pinimg.com/564x/ae/ec/92/aeec9205b9a270c2cfe0dffaaa13667e.jpg)
 
-太子党随张木生张金昌不被信任了 26个月以来武警部队已经三次换参谋长
-![https://i.pinimg.com/564x/7d/89/89/7d89897deb8f233bc5a773743483685a.jpg](https://i.pinimg.com/564x/7d/89/89/7d89897deb8f233bc5a773743483685a.jpg)
 
+太子党随张木生张金昌不被信任了 国民党后代将军郑家概冯丹宇被提拔
+![https://i.pinimg.com/564x/08/91/1b/08911b50919823d2722229df86e3c2a2.jpg](https://i.pinimg.com/564x/08/91/1b/08911b50919823d2722229df86e3c2a2.jpg)
 
 
 反腐孙政才王珉教授似出危机 王岐山托习近平的政工政治局帽子说事
