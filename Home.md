@@ -3,7 +3,7 @@
 
 ![http://ghg3.forums3.com/download/file.php?id=255&sud=42764](http://ghg3.forums3.com/download/file.php?id=255&sud=42764)
 
-
+![http://ghg3.forums3.com/download/file.php?id=254&sud=42764](http://ghg3.forums3.com/download/file.php?id=254&sud=42764)
 
 
 党总是新铘打得老铘哭 孙政才交投名状时可能砸过王岐山的姚依林陈希同帮
