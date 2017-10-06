@@ -4,8 +4,10 @@
 
 
 支那天毒总是被北方蛮族统治 莫卧儿王朝皇族后裔现挣扎在贫民窟中
-支那天毒总是被北方蛮族统治 斯大林扶植毛泽东习近平已如元顺帝
 
+
+支那天毒总是被北方蛮族统治 斯大林扶植毛泽东习近平已如元顺帝
+![https://i.pinimg.com/564x/b7/fe/6c/b7fe6c87e12d16b455a50cdcf6727c6b.jpg](https://i.pinimg.com/564x/b7/fe/6c/b7fe6c87e12d16b455a50cdcf6727c6b.jpg)
 
 国台办三官员间谍罪遭查
 http://www.digitalpodcast.com/feeds/76983-
