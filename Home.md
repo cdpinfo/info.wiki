@@ -1,5 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+国庆参观照片显示习核心实弱以维稳的宣传 并无被高干们众星捧月的地位
+![http://ghg3.forums3.com/download/file.php?id=276&sud=42764](http://ghg3.forums3.com/download/file.php?id=276&sud=42764)
+
+
+
 国庆宴会照片显示习核心实弱以维稳的宣传 并无被高干们众星捧月的地位
 ![http://ghg3.forums3.com/download/file.php?id=275&sud=42764](http://ghg3.forums3.com/download/file.php?id=275&sud=42764)
 
