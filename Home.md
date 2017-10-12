@@ -1,5 +1,32 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+
+
+【耐人尋味】上月密會王岐山班農本周兩會郭文貴| 立場報道| 立場新聞
+https://www.thestandnews.com/.../上月密會王岐山-班農本周兩會...
+Translate this page
+10 hours ago - 流亡美國的中國富豪郭文貴，今日在Twitter發布合照，稱過去一周內與美國白宮前首席策略師班農（Steve Bannon）見了兩次面。而據《金融時報》報道，班農上月才剛剛 ...
+
+
+
+中纪委重点专栏取消王岐山去留再添变数
+www.rfa.org/cantonese/news/column-10112017091324.html
+Translate this page
+10 hours ago - 十八届中纪委周一（9日）开完最后一次全体会议，被指被中纪委书记王岐山钦点，中纪委官网重点专栏「学思践悟」，亦同步宣布停刊。
+
+苹果日报：王岐山或是中共最大贪官- 加拿大加易中文网
+ieasy5.com/htm/chinanews/2017-10-11/15116.html
+Translate this page
+20 hours ago - 中纪委昨日召开全会总结5年反腐成果，是本届中纪委最后一次全会。消息指69岁的中纪委书记王岐山已确定在十九大卸任中纪委书记，他昨日实际是「告别演出」。
+
+
+見過王岐山班農與郭文貴長談- 信報網站hkej.com - 今日信報
+www1.hkej.com/dailynews/article/id/1676345/
+Translate this page
+4 hours ago - 有關中紀委書記王岐山的傳言近日一波接一波，在路透社昨日報道王岐山在十九大後仍將獲任要職之際，多次爆料攻擊王岐山的流亡美國富豪郭文貴，昨在Twitter貼出 ...
+
+
+
 国庆参观照片显示习核心实弱以维稳的宣传 并无被高干们众星捧月的地位
 ![http://ghg3.forums3.com/download/file.php?id=276&sud=42764](http://ghg3.forums3.com/download/file.php?id=276&sud=42764)
 
