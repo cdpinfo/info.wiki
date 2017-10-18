@@ -1,6 +1,10 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
 
+【中共19大】江澤民挨搀扶
+
+
+https://www.pinterest.com/jt0008jt0008/中国政治经济/
 
 【耐人尋味】上月密會王岐山班農本周兩會郭文貴| 立場報道| 立場新聞
 https://www.thestandnews.com/.../上月密會王岐山-班農本周兩會...
