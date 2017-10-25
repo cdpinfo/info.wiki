@@ -1,5 +1,8 @@
 # [http://ghg3.userboard.org](http://ghg3.userboard.org)
 
+"之江新军"多胡锦涛吴志明路线的   中委大换血习近平缺亲信
+
+![https://i.pinimg.com/236x/66/ae/2a/66ae2a73263764d619ff4f68c9ed8547.jpg](https://i.pinimg.com/236x/66/ae/2a/66ae2a73263764d619ff4f68c9ed8547.jpg)
 
 【中共19大】江澤民挨搀扶
 
