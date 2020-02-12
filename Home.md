@@ -1,7 +1,12 @@
 15811485116
 
 
-# [http://ghg3.userboard.org](http://ghg3.userboard.org)
+# [https://github.com/cdpinfo/info/wiki/09591%E2%84%96%E5%86%B7%E6%9D%B0%E7%94%AB%E6%95%99%E6%8E%88%EF%BC%9A%E8%AE%A9%E5%85%B1%E4%BA%A7%E5%85%9A%E8%BD%AF%E7%9D%80%E9%99%86%E5%AE%8C%E6%88%90%E8%81%94%E9%82%A6%E5%88%B6%C2%B7%C2%B7%C2%B7](https://github.com/cdpinfo/info/wiki/09591%E2%84%96%E5%86%B7%E6%9D%B0%E7%94%AB%E6%95%99%E6%8E%88%EF%BC%9A%E8%AE%A9%E5%85%B1%E4%BA%A7%E5%85%9A%E8%BD%AF%E7%9D%80%E9%99%86%E5%AE%8C%E6%88%90%E8%81%94%E9%82%A6%E5%88%B6%C2%B7%C2%B7%C2%B7)
+冷杰甫教授：让共产党软着陆,  完成联邦制···
+
+
+![https://fffasaq.files.wordpress.com/2020/02/e586b7e69db0e794abve99495e4ba91e58589e4b8ade4ba91e585ace6b091e4bbbbe5ada6e9948be5bb96e994a1e69687efbc8ce88081e9a286e5afbce4bbace8bf91e4b98ee6b885e6b497e588b0e7baa2e5908ee4bba3e5928ce58a9.jpg](https://fffasaq.files.wordpress.com/2020/02/e586b7e69db0e794abve99495e4ba91e58589e4b8ade4ba91e585ace6b091e4bbbbe5ada6e9948be5bb96e994a1e69687efbc8ce88081e9a286e5afbce4bbace8bf91e4b98ee6b885e6b497e588b0e7baa2e5908ee4bba3e5928ce58a9.jpg)
+
 
 "之江新军"多胡锦涛吴志明路线的   中委大换血习近平缺亲信
 
